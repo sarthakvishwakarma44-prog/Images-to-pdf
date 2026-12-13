@@ -49,3 +49,11 @@
   <li>Compress pdf and more</li>
 </ul>
 <hr>
+<h1>Problems during creation</h1>
+<hr>
+<p><h4>Actually here i have not faced any problem during creating this project. i just builted it and run it and it was working.</h4></p>
+<hr>
+<h1>Setup instructions.</h1>
+<hr>
+<p><h4>Actually you don't need to setup this, just you need a browser(like chrome, Edge and more) in whichy GitHub profile opens and then you just need open my repo and use them.</h4></p>
+<hr>
