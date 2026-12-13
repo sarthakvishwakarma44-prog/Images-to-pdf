@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images to PDF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Images to PDF.</h1>
+    <hr>
+    <p><h4>Here you can able to convert pages into PDF. And no data will be uploaded at any data center or server.</h4></p>
+    <button class="selecttheimages" id="selectButton">Select the images from here</button>
+    <button class="Start" id="startButton">Start converting!!!!</button>
+    <button class="remove" id="removeButton">Remove them all???</button>
+    <input type="file" id="imageInput" accept="image/*" multiple>
+    <div id="imageList"></div>
+    <p id="message">Select images to begin.</p>
+    <div id="downloadArea"></div>
+    <hr>
+    <h2>How to change images to pdf -</h2>
+    <ul>
+        <li>First select the images by clicking "Select the images from here" button</li>
+        <li>After that click on "Start converting!!!!" button</li>
+        <li>Now your PDF is ready to download</li>
+        <li>Now click in "Remove them all???" button to remove every file and start from begining.</li>
+    </ul>
+    <hr>
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
